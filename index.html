@@ -1,0 +1,341 @@
+  
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductList</title>
+
+    <style>
+        .sorttable{
+            background: url('img/sort.png') no-repeat 98% center;
+            background-size: 16px auto;
+            cursor: pointer;
+        }
+        .asc{
+               background: url('img/down.svg') no-repeat 98% center !important;
+            background-size: 16px auto !important;
+            cursor: pointer;
+        }
+        .desc{
+             background: url('img/up.svg') no-repeat 98% center !important;
+            background-size: 16px auto !important;
+            cursor: pointer;
+        }
+    </style>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+<div class="container">
+    <h3 class="text-primary">Product List</h3>
+
+    <div class="row">
+        <div class="col-sm-4">
+            <div class="input-group mb-2">
+                <input type="text" class="form-control" placeholder="keyword..." id="inputSearch">
+                <button class="btn btn-primary" id="btnSearch" type="button">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <table class="table table-bordered table-sm sorter searcher">
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th class="sorttable searchtable">Code</th>
+                <th class="sorttable searchtable">Name</th>
+                <th class="sorttable searchtable">Qty</th>
+                <th class="sorttable searchtable">Price</th>
+                <th style="width:120px">Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="data">
+            <tr>
+                <td>1</td>
+                <td>P001</td>
+                <td>Mouse</td>
+                <td>10</td>
+                <td>3</td>
+                <td>
+                    <button class="btn btn-success btn-sm">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <button class="btn btn-danger btn-sm">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>P002</td>
+                <td>Mouse</td>
+                <td>10</td>
+                <td>4</td>
+                <td>
+                    <button class="btn btn-success btn-sm">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <button class="btn btn-danger btn-sm">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>P003</td>
+                <td>Monitor</td>
+                <td>10</td>
+                <td>3</td>
+                <td>
+                    <button class="btn btn-success btn-sm">
+                        <i class="fas fa-edit"></i>
+                    </button>
+                    <button class="btn btn-danger btn-sm">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </td>
+            </tr>
+            <tr>
+    <td>4</td>
+    <td>P004</td>
+    <td>Keyboard</td>
+    <td>20</td>
+    <td>8</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>5</td>
+    <td>P005</td>
+    <td>CPU</td>
+    <td>5</td>
+    <td>250</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>6</td>
+    <td>P006</td>
+    <td>RAM</td>
+    <td>30</td>
+    <td>40</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>7</td>
+    <td>P007</td>
+    <td>SSD</td>
+    <td>12</td>
+    <td>90</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>8</td>
+    <td>P008</td>
+    <td>HDD</td>
+    <td>18</td>
+    <td>60</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>9</td>
+    <td>P009</td>
+    <td>Webcam</td>
+    <td>7</td>
+    <td>35</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>10</td>
+    <td>P010</td>
+    <td>Printer</td>
+    <td>4</td>
+    <td>120</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>11</td>
+    <td>P011</td>
+    <td>Speaker</td>
+    <td>25</td>
+    <td>22</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>12</td>
+    <td>P012</td>
+    <td>Headset</td>
+    <td>16</td>
+    <td>28</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+<tr>
+    <td>13</td>
+    <td>P013</td>
+    <td>Router</td>
+    <td>6</td>
+    <td>75</td>
+    <td>
+        <button class="btn btn-success btn-sm"><i class="fas fa-edit"></i></button>
+        <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+    </td>
+</tr>
+
+        </tbody>
+    </table>
+</div>
+
+<script>
+window.onload = function () {
+    let input = document.querySelector('#inputSearch');
+
+    input.addEventListener('keyup', function (event) {
+        const keyword = event.target.value.toLowerCase();
+
+        let ths = document.querySelectorAll('table.searcher > thead > tr > th');
+        let indexes = [];
+
+        ths.forEach((th, index) => {
+            if (th.classList.contains('searchtable')) {
+                indexes.push(index);
+            }
+        });
+
+        let rows = document.querySelectorAll('#data tr');
+        rows = Array.from(rows);
+
+        rows.forEach(row => {
+            let found = false;
+
+            for (let index of indexes) {
+                let text = row.cells[index].textContent.toLowerCase();
+                if (text.indexOf(keyword) > -1) {
+                    found = true;
+                    break;
+                }
+            }
+
+            row.style.display = found ? '' : 'none';
+        });
+    });
+};
+//sort review
+let arr =[3,5,9,3,1,3];
+arr1=["a","b","x","c"];
+// arr.sort(function(a,b){
+//     return -(a-b);
+//     let status=a-b;
+//     console.log(status);
+//    return  -status();
+// });
+// console.log(arr);
+// arr1.sort(function(a,b){
+//     let status =a.localeCompare(b);
+//     console.log(status);
+//     return(status);
+// });
+// console.log(arr1);
+
+
+
+// sort data
+let header = document.querySelector('table.sorter > thead > tr:first-child');
+
+header.addEventListener('click', function (event) {
+    let th = event.target;
+
+    if (th.classList.contains('sorttable')) {
+
+        const index = th.cellIndex;
+        let rows = document.querySelectorAll('table.sorter > tbody > tr');
+        rows = Array.from(rows);
+        if(th.dataset.order ===undefined || th.dataset.order==='asc'){
+            th.dataset.order='desc';
+            th.classList.remove('asc');
+            th.classList.add('desc');
+        }
+        else{
+            th.dataset.order='asc';
+             th.classList.remove('desc');
+              th.classList.add('asc');
+           
+        }
+        rows.sort(function (rowA, rowB) {
+            let a = rowA.cells[index].textContent.trim();
+            let b = rowB.cells[index].textContent.trim();
+            let comValue = 0;
+
+            if (isNaN(a) || isNaN(b)) {
+                comValue = a.localeCompare(b);   
+            } else {
+                comValue = Number(a) - Number(b);
+            }
+            return th.dataset.order === 'asc' ? -comValue:comValue ; // 
+        });
+
+        let i = 1; 
+        let tbody = document.querySelector('table.sorter tbody'); 
+
+        rows.forEach((row) => {
+            row.cells[0].textContent = i;
+            tbody.appendChild(row);
+            i++;
+        });
+    }
+});
+
+
+
+
+</script>
+
+
+</body>
+</html>
