@@ -1,0 +1,16 @@
+.sorttable{
+            background: url('img/sort.png') no-repeat 98% center;
+            background-size: 16px auto;
+            cursor: pointer;
+        }
+        .asc{
+            background: url('img/up.svg') no-repeat 98% center !important;
+            background-size: 16px auto !important;
+        }
+        .desc{
+            background: url('img/down.svg') no-repeat 98% center !important;
+            background-size: 16px auto !important;
+        }
+        #currentPage{
+            width: 60px;
+        }
